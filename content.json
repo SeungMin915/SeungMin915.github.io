@@ -33,7 +33,7 @@
       "en": "I focus on 1 client per month. Please refer to the slot status below. Slots are confirmed in order of payment completion, and work begins sequentially as previous projects finish. Please note a 10% cancellation fee applies."
     },
     "slots": [
-      { "month": "1", "status": "closed", "label": "CLOSED" },
+      { "month": "1", "status": "open", "label": "OPEN" },
       { "month": "2", "status": "open", "label": "OPEN" },
       { "month": "3", "status": "open", "label": "OPEN" },
       { "month": "4", "status": "open", "label": "OPEN" },
@@ -167,7 +167,7 @@
     ]
   },
   "event": {
-    "visibility": "closed",
+    "visibility": "open",
     "title": { "ko": "진행 중인 이벤트", "ja": "開催中のイベント", "en": "Ongoing Event" },
     "cardLabel": { "ko": "이벤트", "ja": "イベント", "en": "Event" },
     "status": { "ko": "진행중", "ja": "開催中", "en": "Active" },
